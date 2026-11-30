@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security Lab | Dorcas Adebamigbe Adeyemi</title>
+<meta name="description" content="Ten defensive-security projects in Python on Linux: monitoring, threat intelligence, malware analysis, web application firewalling and auditing. All public on GitHub.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Security Lab | Dorcas Adebamigbe Adeyemi">
+<meta property="og:description" content="Ten defensive-security projects in Python on Linux, all public on GitHub.">
+<meta property="og:image" content="https://dorcasjames.github.io/photo.jpg">
+<meta property="og:url" content="https://dorcasjames.github.io/security.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23000'/%3E%3Ctext x='32' y='42' font-size='26' font-family='monospace' font-weight='700' text-anchor='middle' fill='%2334F5A0'%3E%3E_%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="security.css?v=1">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="security.html">DORCAS<span>//</span>SECURITY LAB</a>
+    <div class="chips"><b>10 projects</b><b>defensive only</b><b>python</b></div>
+    <a class="back" href="index.html">Back to portfolio</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <p class="prompt"><span class="gt">&gt;</span><span id="typed">defensive / python / own-lab-only</span><i class="caret"></i></p>
+    <h1>Security <em>Lab</em></h1>
+    <p class="lead">Ten defensive-security tools I designed, built and documented in Python on Linux. They cover host and file monitoring, threat-intelligence aggregation, static malware analysis, web application firewalling and privilege-escalation auditing. Every project is public on GitHub.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">See the projects</a>
+      <a class="btn" href="https://github.com/dorcasjames" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="cv-cybersecurity.html">Cybersecurity CV</a>
+    </div>
+    <div class="stats">
+      <div><strong>10</strong><span>public projects</span></div>
+      <div><strong>6</strong><span>focus areas</span></div>
+      <div><strong>Python</strong><span>primary language</span></div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="track">
+      <div>Process monitoring <span>//</span> Registry forensics <span>//</span> IOC aggregation <span>//</span> File-transfer monitoring <span>//</span> PDF malware analysis <span>//</span> Credential awareness <span>//</span> Web application firewall <span>//</span> Privilege-escalation auditing <span>//</span> USB access control <span>//</span> Obfuscation research <span>//</span></div>
+      <div>Process monitoring <span>//</span> Registry forensics <span>//</span> IOC aggregation <span>//</span> File-transfer monitoring <span>//</span> PDF malware analysis <span>//</span> Credential awareness <span>//</span> Web application firewall <span>//</span> Privilege-escalation auditing <span>//</span> USB access control <span>//</span> Obfuscation research <span>//</span></div>
+    </div>
+  </div>
+
+  <section class="sec wrap" id="projects">
+    <p class="eyebrow">[ projects ]</p>
+    <h2>Project catalog</h2>
+    <p class="sub">Filter by focus area. Each card shows what the tool does, its stack and a ready-to-copy clone command.</p>
+    <div class="fbar" id="fbar">
+      <button class="on" data-f="all" type="button">All</button>
+      <button data-f="monitoring" type="button">Monitoring</button>
+      <button data-f="threat" type="button">Threat Intel</button>
+      <button data-f="malware" type="button">Malware</button>
+      <button data-f="web" type="button">Web Security</button>
+      <button data-f="audit" type="button">Auditing</button>
+      <button data-f="research" type="button">Research</button>
+      <span class="count" id="count">10 of 10 shown</span>
+    </div>
+    <div class="cards" id="cards">
+      <article class="pcard rv" data-cat="monitoring" style="--c:#34F5A0;--d:0.0s">
+        <div class="ptop"><span class="idx">[01]</span><span class="tag">Monitoring</span></div>
+        <h3>Sentinel-Process-Agent</h3>
+        <p class="psub">Process and service monitoring system</p>
+        <ul><li>Linux-compatible Python application that simulates Windows process monitoring, service enumeration and cron-job analysis for defensive operations.</li><li>Integrated anomaly detection and real-time alerting.</li></ul>
+        <dl class="meta"><dt>Type</dt><dd>Defensive</dd><dt>Stack</dt><dd>Python, Linux</dd><dt>Focus</dt><dd>Host activity visibility</dd></dl>
+        <div class="cmd"><div class="cmdrow"><code><i>$</i> git clone https://github.com/dorcasjames/sentinel-process-agent.git</code><button class="copy" type="button" data-copy="git clone https://github.com/dorcasjames/sentinel-process-agent.git">Copy</button></div>
+        <a class="repo" href="https://github.com/dorcasjames/sentinel-process-agent" target="_blank" rel="noopener">View repository</a></div>
+      </article>
+      <article class="pcard rv" data-cat="monitoring" style="--c:#34F5A0;--d:0.08s">
+        <div class="ptop"><span class="idx">[02]</span><span class="tag">Monitoring</span></div>
+        <h3>SentinelShield Registry Monitor</h3>
+        <p class="psub">Registry change detection and forensic logging</p>
+        <ul><li>Registry change monitoring built with JSON and SQLite; tracks configuration alterations and unauthorized modifications for forensic analysis.</li><li>Database schema designed for efficient logging and querying, with a dashboard that visualizes security-sensitive changes.</li></ul>
+        <dl class="meta"><dt>Type</dt><dd>Defensive</dd><dt>Stack</dt><dd>Python, JSON, SQLite</dd><dt>Focus</dt><dd>Change detection, forensic logging</dd></dl>
+        <div class="cmd"><div class="cmdrow"><code><i>$</i> git clone https://github.com/dorcasjames/registry-monitor.git</code><button class="copy" type="button" data-copy="git clone https://github.com/dorcasjames/registry-monitor.git">Copy</button></div>
+        <a class="repo" href="https://github.com/dorcasjames/registry-monitor" target="_blank" rel="noopener">View repository</a></div>
+      </article>
+      <article class="pcard rv" data-cat="threat" style="--c:#38BDF8;--d:0.0s">
+        <div class="ptop"><span class="idx">[03]</span><span class="tag">Threat Intel</span></div>
+        <h3>Threat Intelligence Aggregator</h3>
+        <p class="psub">Multi-source security data integration</p>
+        <ul><li>Aggregates threat indicators (IOCs) from multiple security feeds; parses and normalizes the data for threat assessment.</li><li>Correlation engine that identifies related threats and generates intelligence summaries.</li></ul>
+        <dl class="meta"><dt>Type</dt><dd>Defensive</dd><dt>Stack</dt><dd>Python</dd><dt>Focus</dt><dd>IOC aggregation and correlation</dd></dl>
+        <div class="cmd"><div class="cmdrow"><code><i>$</i> git clone https://github.com/dorcasjames/threat-intelligence-aggregator.git</code><button class="copy" type="button" data-copy="git clone https://github.com/dorcasjames/threat-intelligence-aggregator.git">Copy</button></div>
+        <a class="repo" href="https://github.com/dorcasjames/threat-intelligence-aggregator" target="_blank" rel="noopener">View repository</a></div>
+      </article>
+      <article class="pcard rv" data-cat="monitoring" style="--c:#34F5A0;--d:0.08s">
+        <div class="ptop"><span class="idx">[04]</span><span class="tag">Monitoring</span></div>
+        <h3>File Transfer Monitoring System</h3>
+        <p class="psub">Access tracking and forensic evidence collection</p>
+        <ul><li>Monitors file access and transfers to detect unauthorized data movement and flag suspicious access patterns.</li><li>Forensic logging mechanism that supports incident response and data-exfiltration risk assessment.</li></ul>
+        <dl class="meta"><dt>Type</dt><dd>Defensive</dd><dt>Stack</dt><dd>Python</dd><dt>Focus</dt><dd>Data-movement visibility, incident response</dd></dl>
+        <div class="cmd"><div class="cmdrow"><code><i>$</i> git clone https://github.com/dorcasjames/file-transfer-monitoring-system.git</code><button class="copy" type="button" data-copy="git clone https://github.com/dorcasjames/file-transfer-monitoring-system.git">Copy</button></div>
+        <a class="repo" href="https://github.com/dorcasjames/file-transfer-monitoring-system" target="_blank" rel="noopener">View repository</a></div>
+      </article>
+      <article class="pcard rv" data-cat="malware" style="--c:#FF5C6C;--d:0.0s">
+        <div class="ptop"><span class="idx">[05]</span><span class="tag">Malware</span></div>
+        <h3>PDF Malware Analysis Toolkit</h3>
+        <p class="psub">Static malware detection and classification</p>
+        <ul><li>Analyzes suspicious PDF files, identifies indicators of compromise and classifies threat severity and attack vectors.</li><li>Pattern recognition for malware signature detection, with a reporting framework for threat assessment.</li></ul>
+        <dl class="meta"><dt>Type</dt><dd>Defensive</dd><dt>Stack</dt><dd>Python</dd><dt>Focus</dt><dd>Static analysis, IOC extraction</dd></dl>
+        <div class="cmd"><div class="cmdrow"><code><i>$</i> git clone https://github.com/dorcasjames/pdf-malware-analysis-toolkit.git</code><button class="copy" type="button" data-copy="git clone https://github.com/dorcasjames/pdf-malware-analysis-toolkit.git">Copy</button></div>
+        <a class="repo" href="https://github.com/dorcasjames/pdf-malware-analysis-toolkit" target="_blank" rel="noopener">View repository</a></div>
+      </article>
+      <article class="pcard rv" data-cat="research" style="--c:#94A3B8;--d:0.08s">
+        <div class="ptop"><span class="idx">[06]</span><span class="tag">Research</span></div>
+        <h3>Password Cracking and Credential Attack Suite</h3>
+        <p class="psub">Educational security-testing framework</p>
+        <ul><li>Demonstrates password attack techniques, hash analysis and credential vulnerabilities, for defensive awareness.</li><li>Documents common attack vectors, countermeasures and best practices for credential protection.</li></ul>
+        <dl class="meta"><dt>Type</dt><dd>Educational</dd><dt>Stack</dt><dd>Python</dd><dt>Focus</dt><dd>Awareness and countermeasures</dd></dl>
+        <div class="cmd"><div class="cmdrow"><code><i>$</i> git clone https://github.com/dorcasjames/password-cracking-credential-suite.git</code><button class="copy" type="button" data-copy="git clone https://github.com/dorcasjames/password-cracking-credential-suite.git">Copy</button></div>
+        <a class="repo" href="https://github.com/dorcasjames/password-cracking-credential-suite" target="_blank" rel="noopener">View repository</a></div>
+      </article>
+      <article class="pcard rv" data-cat="web" style="--c:#A78BFA;--d:0.0s">
+        <div class="ptop"><span class="idx">[07]</span><span class="tag">Web Security</span></div>
+        <h3>SentinelShield WAF</h3>
+        <p class="psub">Web application firewall engine</p>
+        <ul><li>Rule-based firewall that detects and blocks common attack patterns (SQL injection, XSS, path traversal) at the request level.</li><li>Request logging and alerting to support incident review and tuning of detection rules.</li></ul>
+        <dl class="meta"><dt>Type</dt><dd>Defensive</dd><dt>Stack</dt><dd>Python</dd><dt>Focus</dt><dd>Request-level attack detection</dd></dl>
+        <div class="cmd"><div class="cmdrow"><code><i>$</i> git clone https://github.com/dorcasjames/sentinelshield-waf.git</code><button class="copy" type="button" data-copy="git clone https://github.com/dorcasjames/sentinelshield-waf.git">Copy</button></div>
+        <a class="repo" href="https://github.com/dorcasjames/sentinelshield-waf" target="_blank" rel="noopener">View repository</a></div>
+      </article>
+      <article class="pcard rv" data-cat="audit" style="--c:#FFB020;--d:0.08s">
+        <div class="ptop"><span class="idx">[08]</span><span class="tag">Auditing</span></div>
+        <h3>Privilege Escalation Automation Toolkit</h3>
+        <p class="psub">Linux privilege-escalation auditing</p>
+        <ul><li>Enumerates common Linux privilege-escalation vectors (misconfigurations, weak permissions, exploitable services) for defensive auditing.</li><li>Produces structured reports that flag escalation risks and prioritize remediation.</li></ul>
+        <dl class="meta"><dt>Type</dt><dd>Defensive</dd><dt>Stack</dt><dd>Python, Linux</dd><dt>Focus</dt><dd>Hardening and remediation priority</dd></dl>
+        <div class="cmd"><div class="cmdrow"><code><i>$</i> git clone https://github.com/dorcasjames/privesc-automation-toolkit.git</code><button class="copy" type="button" data-copy="git clone https://github.com/dorcasjames/privesc-automation-toolkit.git">Copy</button></div>
+        <a class="repo" href="https://github.com/dorcasjames/privesc-automation-toolkit" target="_blank" rel="noopener">View repository</a></div>
+      </article>
+      <article class="pcard rv" data-cat="monitoring" style="--c:#34F5A0;--d:0.0s">
+        <div class="ptop"><span class="idx">[09]</span><span class="tag">Monitoring</span></div>
+        <h3>USB Control Framework</h3>
+        <p class="psub">Removable media access control and monitoring</p>
+        <ul><li>Monitors and controls USB device connections, flagging unauthorized removable media for data-loss prevention.</li><li>Logs device events for forensic review and policy enforcement.</li></ul>
+        <dl class="meta"><dt>Type</dt><dd>Defensive</dd><dt>Stack</dt><dd>Python</dd><dt>Focus</dt><dd>Endpoint control, data-loss prevention</dd></dl>
+        <div class="cmd"><div class="cmdrow"><code><i>$</i> git clone https://github.com/dorcasjames/usb-control-framework.git</code><button class="copy" type="button" data-copy="git clone https://github.com/dorcasjames/usb-control-framework.git">Copy</button></div>
+        <a class="repo" href="https://github.com/dorcasjames/usb-control-framework" target="_blank" rel="noopener">View repository</a></div>
+      </article>
+      <article class="pcard rv" data-cat="research" style="--c:#94A3B8;--d:0.08s">
+        <div class="ptop"><span class="idx">[10]</span><span class="tag">Research</span></div>
+        <h3>Payload Encoder</h3>
+        <p class="psub">Encoding utility for security testing research</p>
+        <ul><li>Demonstrates obfuscation techniques used in security testing and defensive signature research.</li><li>Documents encoding schemes and their detection implications for blue-team awareness.</li></ul>
+        <dl class="meta"><dt>Type</dt><dd>Research</dd><dt>Stack</dt><dd>JavaScript</dd><dt>Focus</dt><dd>Obfuscation awareness, detection research</dd></dl>
+        <div class="cmd"><div class="cmdrow"><code><i>$</i> git clone https://github.com/dorcasjames/payload-encoder.git</code><button class="copy" type="button" data-copy="git clone https://github.com/dorcasjames/payload-encoder.git">Copy</button></div>
+        <a class="repo" href="https://github.com/dorcasjames/payload-encoder" target="_blank" rel="noopener">View repository</a></div>
+      </article>
+    </div>
+    <p class="empty" id="empty">Nothing matches that filter.</p>
+    <div class="howto"><b>How to read:</b> each card is one project. The tag is its focus area, <b>Type</b> says whether it is a defensive tool, an educational framework or research, and the command line copies the clone command for its repository.</div>
+  </section>
+
+  <section class="sec wrap" id="how">
+    <p class="eyebrow">[ the lab ]</p>
+    <h2>How and where I build</h2>
+    <div class="blocks">
+      <div class="block rv"><p class="k">[A] WORKFLOW</p><h3>Build, test, document, publish</h3>
+        <ul>
+          <li><b>Build</b> small, single-purpose tools in Python.</li>
+          <li><b>Test</b> in my own Linux environments and virtual machines.</li>
+          <li><b>Document</b> what each tool detects, what it logs and how to read its output.</li>
+          <li><b>Publish</b> to GitHub so anyone can review the work.</li>
+        </ul></div>
+      <div class="block rv" style="--d:.08s"><p class="k">[B] TOOLBOX</p><h3>What I work with</h3>
+        <p>Command-line first, on Linux.</p>
+        <div class="tools"><span>Python</span><span>Bash</span><span>Git &amp; GitHub</span><span>JSON</span><span>SQLite</span><span>Ubuntu</span><span>Kali Linux</span><span>Termux</span><span>Windows administration</span><span>VirtualBox</span></div></div>
+      <div class="block rv"><p class="k">[C] LEARNING</p><h3>Where I am heading</h3>
+        <ul>
+          <li><b>In progress:</b> preparing for Microsoft SC-900 (Security, Compliance and Identity Fundamentals).</li>
+          <li><b>Studying:</b> Governance, Risk and Compliance (GRC) through the NIST CSF, ISO 27001 and SOC 2 frameworks.</li>
+          <li><b>Ongoing:</b> digital forensics, ethical hacking, security monitoring, threat analysis and intelligence.</li>
+        </ul></div>
+      <div class="block rv" style="--d:.08s"><p class="k">[D] RESPONSIBLE USE</p><h3>Defensive and educational</h3>
+        <ul>
+          <li><b>Own systems only.</b> The tools run on machines and files I own or am authorized to test.</li>
+          <li><b>Educational and research projects</b> (the credential suite and the payload encoder) are labeled as such and aimed at defensive awareness.</li>
+          <li><b>Nothing here</b> is meant for use against systems you do not own.</li>
+        </ul></div>
+    </div>
+  </section>
+
+  <section class="cta wrap">
+    <h2 class="rv">Want to talk <em>security?</em></h2>
+    <p class="rv">Open to conversations about entry-level security, monitoring and GRC work.</p>
+    <div class="actions rv">
+      <a class="btn primary" href="mailto:tszibiah@gmail.com">tszibiah@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/dorcas-adebamigbe" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/dorcasjames" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://x.com/ts_Zibia" target="_blank" rel="noopener">X</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>&copy; 2026 Dorcas Adebamigbe Adeyemi</span><span>Defensive security projects &middot; public on GitHub</span></div>
+</footer>
+
+<script src="security.js?v=1"></script>
+</body>
+</html>
