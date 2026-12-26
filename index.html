@@ -17,195 +17,44 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="home.css?v=1">
 </head>
 <body>
-<div class="progress" id="progress"></div>
-
-<header class="site-header" id="header">
-  <div class="container nav">
-    <a class="brand" href="#home" aria-label="Home">DA<span>.</span></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
-    <nav class="links" id="links" aria-label="Primary">
-      <a href="#work">Work</a>
-      <a href="security.html">Security Lab</a>
-      <a href="#services">Services</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <a class="nav-cv" href="cv.html">CVs</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-  <section class="hero" id="home">
-    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="grid-bg"></div>
-    <div class="container hero-inner">
-      <div class="hero-text">
-        <div class="pill"><span class="dot"></span> Available for remote roles</div>
-        <p class="eyebrow">Remote / Global</p>
-        <h1>Adebamigbe<br><span class="grad">Dorcas Adeyemi</span></h1>
-        <p class="role">I'm a <span id="rotator">Virtual Assistant</span><span class="caret"></span></p>
-        <p class="lead">Remote virtual assistant who keeps inboxes, calendars, research and workflows running smoothly, backed by five years of teaching experience and hands-on cybersecurity skills.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="mailto:tszibiah@gmail.com">Hire me</a>
-          <a class="btn btn-wa" href="https://wa.me/2348134538338" target="_blank" rel="noopener">WhatsApp</a>
-          <a class="btn" href="#work">View my work</a>
-          </div>
-        <div class="cv-row"><span>View CV:</span><a href="cv-va.html">Virtual Assistant</a><a href="cv-educator.html">Educator</a><a href="cv-cybersecurity.html">Cybersecurity</a></div>
-      </div>
-      <div class="hero-photo">
-        <div class="avatar"><img src="photo.jpg" alt="Portrait of Adebamigbe Dorcas Adeyemi"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="stats">
-    <div class="container stat-grid">
-      <div class="stat reveal"><strong data-count="5" data-suffix="+">5+</strong><span>Years in education</span></div>
-      <div class="stat reveal" style="--d:.08s"><strong data-count="40" data-suffix="+">40+</strong><span>Digital assets coordinated monthly</span></div>
-      <div class="stat reveal" style="--d:.16s"><strong data-count="300" data-suffix="+">300+</strong><span>Monthly emails managed</span></div>
-      <div class="stat reveal" style="--d:.24s"><strong data-count="10" data-suffix="">10</strong><span>Security projects built</span></div>
-    </div>
-  </section>
-
-  <section class="section" id="work">
-    <div class="container">
-      <div class="head reveal">
-        <p class="label">Selected work</p>
-        <h2 class="title">Applied security <span class="grad">projects</span></h2>
-        <p class="intro">Practical defensive-security and security-testing projects, all public on GitHub.</p>
-      </div>
-      <div class="grid2">
-        <article class="card project reveal">
-          <div class="thumb t1">WAF</div>
-          <div class="pbody">
-            <p class="num">01</p>
-            <h3>SentinelShield WAF</h3>
-            <p>Rule-based web application firewall that detects and blocks SQL injection, XSS and path-traversal patterns at the request level, with logging and alerting for incident review.</p>
-            <div class="chips"><span>Python</span><span>WAF</span><span>Web Security</span></div>
-            <a class="plink" href="https://github.com/dorcasjames/sentinelshield-waf" target="_blank" rel="noopener">View on GitHub</a>
-          </div>
-        </article>
-        <article class="card project reveal" style="--d:.1s">
-          <div class="thumb t2">PDF</div>
-          <div class="pbody">
-            <p class="num">02</p>
-            <h3>PDF Malware Analysis Toolkit</h3>
-            <p>Static analysis workflow for suspicious PDFs that identifies indicators of compromise, classifies threat severity and attack vectors, and produces threat-assessment reports.</p>
-            <div class="chips"><span>Python</span><span>Malware</span><span>IOCs</span></div>
-            <a class="plink" href="https://github.com/dorcasjames/pdf-malware-analysis-toolkit" target="_blank" rel="noopener">View on GitHub</a>
-          </div>
-        </article>
-        <article class="card project reveal">
-          <div class="thumb t3">IOC</div>
-          <div class="pbody">
-            <p class="num">03</p>
-            <h3>Threat Intelligence Aggregator</h3>
-            <p>Aggregates indicators of compromise from multiple security feeds, normalizes them, and correlates related threats into intelligence summaries.</p>
-            <div class="chips"><span>Python</span><span>IOC</span><span>Threat Intel</span></div>
-            <a class="plink" href="https://github.com/dorcasjames/threat-intelligence-aggregator" target="_blank" rel="noopener">View on GitHub</a>
-          </div>
-        </article>
-        <article class="card project reveal" style="--d:.1s">
-          <div class="thumb t4">PROC</div>
-          <div class="pbody">
-            <p class="num">04</p>
-            <h3>Sentinel-Process-Agent</h3>
-            <p>Linux-compatible Python tool simulating Windows-style process monitoring, service enumeration and cron-job analysis, with anomaly detection and real-time alerting.</p>
-            <div class="chips"><span>Python</span><span>Monitoring</span><span>Linux</span></div>
-            <a class="plink" href="https://github.com/dorcasjames/sentinel-process-agent" target="_blank" rel="noopener">View on GitHub</a>
-          </div>
-        </article>
-      </div>
-
-      <details class="more reveal">
-        <summary>More projects (6)</summary>
-        <div class="more-list">
-          <a class="row" href="https://github.com/dorcasjames/registry-monitor" target="_blank" rel="noopener"><div><b>SentinelShield Registry Monitor</b><small>Registry-change detection with JSON and SQLite-backed forensic logging.</small></div><span>↗</span></a>
-          <a class="row" href="https://github.com/dorcasjames/file-transfer-monitoring-system" target="_blank" rel="noopener"><div><b>File Transfer Monitoring System</b><small>Tracks file access and transfers, with logging for incident-response review.</small></div><span>↗</span></a>
-          <a class="row" href="https://github.com/dorcasjames/password-cracking-credential-suite" target="_blank" rel="noopener"><div><b>Credential Attack Suite</b><small>Educational framework covering password attacks, hashes and credential weaknesses.</small></div><span>↗</span></a>
-          <a class="row" href="https://github.com/dorcasjames/privesc-automation-toolkit" target="_blank" rel="noopener"><div><b>Privilege Escalation Automation</b><small>Enumerates Linux privilege-escalation vectors for defensive auditing and prioritization.</small></div><span>↗</span></a>
-          <a class="row" href="https://github.com/dorcasjames/usb-control-framework" target="_blank" rel="noopener"><div><b>USB Control Framework</b><small>Monitors USB-device connections and records events for access control and review.</small></div><span>↗</span></a>
-          <a class="row" href="https://github.com/dorcasjames/payload-encoder" target="_blank" rel="noopener"><div><b>Payload Encoder</b><small>Encoding utility for exploring obfuscation concepts and defensive signature research.</small></div><span>↗</span></a>
-        </div>
-      </details>
-      <div class="center reveal"><a class="btn btn-primary" href="security.html">Open the Security Lab</a>
-      <a class="btn" href="https://github.com/dorcasjames" target="_blank" rel="noopener">All repositories on GitHub</a></div>
-    </div>
-  </section>
-
-  <section class="section section-alt" id="services">
-    <div class="container">
-      <div class="head reveal">
-        <p class="label">How I can help</p>
-        <h2 class="title">Reliable remote <span class="grad">support</span></h2>
-        <p class="intro">Day-to-day coordination for founders, teams and busy professionals.</p>
-      </div>
-      <div class="grid3">
-        <div class="card reveal"><div class="icon">📧</div><h3>Inbox &amp; communication</h3><p>Managing 300+ monthly emails with a consistent 24-hour response target.</p><div class="chips tools"><span>Google Workspace</span></div></div>
-        <div class="card reveal" style="--d:.08s"><div class="icon">📅</div><h3>Calendar &amp; client management</h3><p>Calendar scheduling, coordination and day-to-day client support.</p><div class="chips tools"><span>Google Workspace</span></div></div>
-        <div class="card reveal" style="--d:.16s"><div class="icon">🗂️</div><h3>Workflows &amp; content</h3><p>Organized digital workflows and content calendars, coordinating 40+ monthly digital assets.</p><div class="chips tools"><span>Asana</span><span>Trello</span><span>Notion</span><span>Google Workspace</span></div></div>
-        <div class="card reveal"><div class="icon">🔎</div><h3>Research &amp; reporting</h3><p>Online research and clear reports that support leadership decisions.</p><div class="chips tools"><span>Google Workspace</span><span>Excel</span></div></div>
-        <div class="card reveal" style="--d:.08s"><div class="icon">📸</div><h3>Media support</h3><p>Photography and editing, plus scripture and slide presentation management.</p><div class="chips tools"><span>Lightroom</span><span>EasyWorship</span><span>PowerPoint</span></div></div>
-        <div class="card reveal" style="--d:.16s"><div class="icon">📁</div><h3>Documentation &amp; records</h3><p>Organizing business, user and financial records with structured database management and analysis, using automated systems.</p><div class="chips tools"><span>Notion</span><span>Excel</span><span>Google Sheets</span></div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="about">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-text reveal">
-          <p class="label">About me</p>
-          <h2 class="title">Organized. Technical. <span class="grad">Dependable.</span></h2>
-          <p style="margin-top:22px">I bring together strong organization, communication and learning skills with practical technical experience. My work spans remote administration, classroom delivery and hands-on cybersecurity projects.</p>
-          <p>I am comfortable learning new tools, documenting work clearly, researching unfamiliar problems and turning tasks into structured, repeatable workflows.</p>
-          <div class="actions"><a class="btn btn-primary" href="cv.html">Choose a CV</a></div>
-        </div>
-        <div class="facts">
-          <div class="card reveal"><small>Education</small><h3>B.Sc. (Education)</h3><p>Adeyemi Federal University of Education, Ondo. Completed 2026. Specialization in Mathematics, Physics and General Science Education.</p></div>
-          <div class="card reveal" style="--d:.08s"><small>Certification</small><h3>Virtual Assistant Professional (VAP)</h3><p>Digital Exchange Academy (DEXA), April 2024.</p></div>
-          <div class="card reveal" style="--d:.16s"><small>Research</small><h3>Sleep, Rest &amp; Academic Performance</h3><p>Final-year research project on the effects of sleep and rest on academic performance (2025).</p></div>
-        </div>
-      </div>
-
-      <div class="skills">
-        <div class="card reveal"><h3>Virtual Assistance</h3><div class="chips"><span>Executive Assistance</span><span>Inbox Management</span><span>Calendar Scheduling</span><span>Online Research</span><span>Documentation</span><span>Workflow Coordination</span><span>Google Workspace</span><span>Asana / Trello</span></div></div>
-        <div class="card reveal" style="--d:.08s"><h3>Education</h3><div class="chips"><span>Curriculum Design</span><span>Mathematics</span><span>Physics</span><span>Geography</span><span>Student Assessment</span><span>Classroom Management</span><span>Google Classroom</span><span>Digital Learning</span></div></div>
-        <div class="card reveal" style="--d:.16s"><h3>Cybersecurity</h3><div class="chips"><span>Python</span><span>Bash</span><span>Linux / Termux</span><span>Git &amp; GitHub</span><span>Network Analysis</span><span>Threat Intelligence</span><span>Malware Analysis</span><span>Security Monitoring</span><span>Web Security</span></div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section-alt contact" id="contact">
-    <div class="blob b2" style="top:-200px;right:-100px"></div>
-    <div class="container" style="position:relative;z-index:1">
-      
-      <h2 class="reveal">Let's build something <span class="grad">useful.</span></h2>
-      <p class="sub reveal">Open to remote, full-time and contract opportunities across Virtual Assistance, Education and Cybersecurity.</p>
-      <div class="actions reveal">
-        <a class="btn btn-wa" href="https://wa.me/2348134538338" target="_blank" rel="noopener">Chat on WhatsApp</a>
-        <a class="btn btn-primary" href="mailto:tszibiah@gmail.com">tszibiah@gmail.com</a>
-      </div>
-      <div class="socials reveal">
-        <a href="https://www.linkedin.com/in/dorcas-adebamigbe" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/dorcasjames" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.instagram.com/ts_zibiah" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://t.me/zibiaih" target="_blank" rel="noopener">Telegram</a>
-        <a href="https://x.com/ts_Zibia" target="_blank" rel="noopener">X</a>
-      </div>
-    </div>
-  </section>
+<div class="bar"></div>
+<header><div class="wrap"><a href="#top"><b>DA<span class="grad">.</span></b></a>
+<nav><a href="#services">Services</a><a href="#plan">Build your plan</a><a href="#work">Work</a><a href="security.html">Security Lab</a><a href="#about">About</a><a href="cv.html">CVs</a></nav>
+<a class="btn main sm" href="#plan">Hire me</a></div></header>
+<main id="top">
+<div class="hero"><canvas id="net" aria-hidden="true"></canvas><div class="wrap">
+<span class="tag"><i></i>Available for remote roles · Remote / Global</span>
+<h1>Your busywork, <span class="grad">handled.</span></h1>
+<p class="lead">I'm Adebamigbe Dorcas Adeyemi, a virtual assistant who keeps inboxes, calendars, research and workflows running, with a teacher's clarity and a security-minded eye.</p>
+<div class="row"><a class="btn main" href="#plan">Build your support plan</a><a class="btn" href="cv.html">View my CV</a></div>
+<div class="demo"><div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-demo="inbox">📧 Inbox</button><button role="tab" aria-selected="false" data-demo="calendar">📅 Calendar</button><button role="tab" aria-selected="false" data-demo="content">🗂️ Content</button><button role="tab" aria-selected="false" data-demo="security">🛡️ Security</button></div>
+<div class="screen" id="screen"></div></div>
+</div></div>
+<section><div class="wrap stats reveal">
+<div><strong data-count="5" data-suffix="+">5+</strong><span>Years in education</span></div><div><strong data-count="40" data-suffix="+">40+</strong><span>Digital assets coordinated monthly</span></div><div><strong data-count="300" data-suffix="+">300+</strong><span>Monthly emails managed</span></div><div><strong data-count="10">10</strong><span>Security projects built</span></div></div></section>
+<section id="services" class="alt"><div class="wrap"><h2>What you <span class="grad">get</span></h2><p class="sub">Day-to-day support for founders, teams and busy professionals.</p><div class="grid"><div class="card reveal"><em>📧</em><h3>Inbox &amp; communication</h3><p>Managing 300+ monthly emails with a consistent 24-hour response target.</p></div><div class="card reveal"><em>📅</em><h3>Calendar &amp; client management</h3><p>Calendar scheduling, coordination and day-to-day client support.</p></div><div class="card reveal"><em>🗂️</em><h3>Workflows &amp; content</h3><p>Organized digital workflows and content calendars, coordinating 40+ monthly digital assets.</p></div><div class="card reveal"><em>🔎</em><h3>Research &amp; reporting</h3><p>Online research and clear reports that support leadership decisions.</p></div><div class="card reveal"><em>📸</em><h3>Media support</h3><p>Photography and editing, plus scripture and slide presentation management.</p></div><div class="card reveal"><em>📁</em><h3>Documentation &amp; records</h3><p>Organizing business, user and financial records with structured database management and analysis, using automated systems.</p></div></div></div></section>
+<section id="plan"><div class="wrap"><h2>Build your <span class="grad">support plan</span></h2><p class="sub">Pick what's eating your time. Your message is written for you.</p>
+<div class="builder"><div class="opts"><button type="button" class="opt" aria-pressed="false">Inbox management</button><button type="button" class="opt" aria-pressed="false">Calendar scheduling</button><button type="button" class="opt" aria-pressed="false">Client support</button><button type="button" class="opt" aria-pressed="false">Online research</button><button type="button" class="opt" aria-pressed="false">Content calendar</button><button type="button" class="opt" aria-pressed="false">Photo editing</button><button type="button" class="opt" aria-pressed="false">Records & spreadsheets</button><button type="button" class="opt" aria-pressed="false">Slides & presentations</button></div><div class="plan" aria-live="polite"><h3>Your plan</h3><ul id="planList"></ul><a class="btn main" id="waPlan" target="_blank" rel="noopener" href="https://wa.me/2348134538338">Send on WhatsApp</a><a class="btn" id="mailPlan" href="mailto:tszibiah@gmail.com">Send by email</a></div></div></div></section>
+<section class="alt"><div class="wrap"><h2>How it <span class="grad">works</span></h2><p class="sub">Three simple steps.</p><div class="grid"><div class="card reveal"><em>1️⃣</em><h3>Tell me the tasks</h3><p>Use the plan builder or send a message.</p></div><div class="card reveal"><em>2️⃣</em><h3>Agree the scope</h3><p>We settle hours, tools and how you want updates.</p></div><div class="card reveal"><em>3️⃣</em><h3>I get to work</h3><p>You get organised follow-through and clear reports.</p></div></div></div></section>
+<section id="work"><div class="wrap"><h2>Security <span class="grad">projects</span></h2><p class="sub">Self-directed projects, all public on GitHub.</p>
+<div class="filters"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="web" aria-pressed="false">Web</button><button type="button" data-f="threat" aria-pressed="false">Threats</button><button type="button" data-f="monitor" aria-pressed="false">Monitoring</button><button type="button" data-f="test" aria-pressed="false">Testing</button></div>
+<div class="grid"><a class="card proj reveal" data-cat="web" href="https://github.com/dorcasjames/sentinelshield-waf" target="_blank" rel="noopener"><small>WEB SECURITY</small><h3>SentinelShield WAF</h3><p>Rule-based web application firewall that detects and blocks SQL injection, XSS and path-traversal patterns at the request level, with logging and alerting for incident review.</p></a><a class="card proj reveal" data-cat="threat" href="https://github.com/dorcasjames/pdf-malware-analysis-toolkit" target="_blank" rel="noopener"><small>THREAT ANALYSIS</small><h3>PDF Malware Analysis Toolkit</h3><p>Static analysis workflow for suspicious PDFs that identifies indicators of compromise, classifies threat severity and attack vectors, and produces threat-assessment reports.</p></a><a class="card proj reveal" data-cat="threat" href="https://github.com/dorcasjames/threat-intelligence-aggregator" target="_blank" rel="noopener"><small>THREAT ANALYSIS</small><h3>Threat Intelligence Aggregator</h3><p>Aggregates indicators of compromise from multiple security feeds, normalizes them, and correlates related threats into intelligence summaries.</p></a><a class="card proj reveal" data-cat="monitor" href="https://github.com/dorcasjames/sentinel-process-agent" target="_blank" rel="noopener"><small>MONITORING</small><h3>Sentinel-Process-Agent</h3><p>Linux-compatible Python tool simulating Windows-style process monitoring, service enumeration and cron-job analysis, with anomaly detection and real-time alerting.</p></a><a class="card proj reveal" data-cat="monitor" href="https://github.com/dorcasjames/registry-monitor" target="_blank" rel="noopener"><small>MONITORING</small><h3>SentinelShield Registry Monitor</h3><p>Registry-change detection with JSON and SQLite-backed forensic logging.</p></a><a class="card proj reveal" data-cat="monitor" href="https://github.com/dorcasjames/file-transfer-monitoring-system" target="_blank" rel="noopener"><small>MONITORING</small><h3>File Transfer Monitoring System</h3><p>Tracks file access and transfers, with logging for incident-response review.</p></a><a class="card proj reveal" data-cat="test" href="https://github.com/dorcasjames/password-cracking-credential-suite" target="_blank" rel="noopener"><small>SECURITY TESTING</small><h3>Credential Attack Suite</h3><p>Educational framework covering password attacks, hashes and credential weaknesses.</p></a><a class="card proj reveal" data-cat="test" href="https://github.com/dorcasjames/privesc-automation-toolkit" target="_blank" rel="noopener"><small>SECURITY TESTING</small><h3>Privilege Escalation Automation</h3><p>Enumerates Linux privilege-escalation vectors for defensive auditing and prioritization.</p></a><a class="card proj reveal" data-cat="monitor" href="https://github.com/dorcasjames/usb-control-framework" target="_blank" rel="noopener"><small>MONITORING</small><h3>USB Control Framework</h3><p>Monitors USB-device connections and records events for access control and review.</p></a><a class="card proj reveal" data-cat="test" href="https://github.com/dorcasjames/payload-encoder" target="_blank" rel="noopener"><small>SECURITY TESTING</small><h3>Payload Encoder</h3><p>Encoding utility for exploring obfuscation concepts and defensive signature research.</p></a></div><div class="row"><a class="btn" href="security.html">Open the Security Lab</a></div></div></section>
+<section id="about" class="alt"><div class="wrap about reveal"><img src="photo.jpg" alt="Portrait of Adebamigbe Dorcas Adeyemi"><div><h2>Organised. Technical. <span class="grad">Dependable.</span></h2>
+<p>I bring together organisation, communication and quick learning with practical technical experience across remote administration, teaching and cybersecurity projects.</p>
+<p>B.Sc. (Education), Adeyemi Federal University of Education, 2026.<br>Virtual Assistant Professional (VAP), DEXA, 2024.</p>
+<a class="btn" href="cv.html">Choose a CV</a></div></div></section>
+<section><div class="wrap" style="max-width:720px"><h2>Quick <span class="grad">answers</span></h2>
+<details><summary>Do you work remotely?</summary><p>Yes. I work remotely with clients anywhere.</p></details>
+<details><summary>Which tools do you use?</summary><p>Google Workspace, Excel, Notion, Asana, Trello, Lightroom, PowerPoint and EasyWorship.</p></details>
+<details><summary>What roles are you open to?</summary><p>Remote full-time and contract work in virtual assistance, education and cybersecurity.</p></details></div></section>
+<section class="alt end"><div class="wrap"><h2>Ready to get your <span class="grad">time back?</span></h2><p class="sub">Send a message and tell me what needs doing.</p><div class="row"><a class="btn main" href="https://wa.me/2348134538338" target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn" href="mailto:tszibiah@gmail.com">Email me</a></div></div></section>
 </main>
-
-<footer>
-  <div class="container foot">
-    <span>© 2026 Adebamigbe Dorcas Adeyemi</span>
-    <span>Hosted on GitHub Pages</span>
-  </div>
-</footer>
-
-<script src="script.js?v=3"></script>
+<footer><div class="wrap"><a href="https://www.linkedin.com/in/dorcas-adebamigbe" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/dorcasjames" target="_blank" rel="noopener">GitHub</a><a href="https://www.instagram.com/ts_zibiah" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/zibiaih" target="_blank" rel="noopener">Telegram</a><a href="https://x.com/ts_Zibia" target="_blank" rel="noopener">X</a><p>© 2026 Adebamigbe Dorcas Adeyemi</p></div></footer>
+<div class="sticky"><a class="btn main" href="#plan">Hire me</a><a class="btn" href="https://wa.me/2348134538338" target="_blank" rel="noopener">WhatsApp</a></div>
+<script src="home.js?v=1"></script>
 </body>
 </html>
