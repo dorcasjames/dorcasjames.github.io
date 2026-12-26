@@ -107,10 +107,10 @@
     x.clearRect(0, 0, W, H);
     dots.forEach(function (a, i) {
       a[0] = (a[0] + a[2] * .4 + W) % W; a[1] = (a[1] + a[3] * .4 + H) % H;
-      x.fillStyle = '#2DD4BF'; x.fillRect(a[0], a[1], 2, 2);
+      x.fillStyle = '#C6FF3D'; x.fillRect(a[0], a[1], 2, 2);
       for (var j = i + 1; j < dots.length; j++) {
         var b = dots[j], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
-        if (d < 110) { x.strokeStyle = 'rgba(139,92,246,' + (1 - d / 110) * .5 + ')'; x.beginPath(); x.moveTo(a[0], a[1]); x.lineTo(b[0], b[1]); x.stroke(); }
+        if (d < 110) { x.strokeStyle = 'rgba(124,58,237,' + (1 - d / 110) * .5 + ')'; x.beginPath(); x.moveTo(a[0], a[1]); x.lineTo(b[0], b[1]); x.stroke(); }
       }
     });
     if (!still) requestAnimationFrame(draw);
